@@ -1,0 +1,16 @@
+# 비밀 — 실제 키는 .env 에만 둔다
+.env
+
+# 파이썬 환경·캐시
+.venv/
+__pycache__/
+.pytest_cache/
+
+# 대회 운영진 자료(올리지 않는다)와 실행 산출물
+data/raw/
+runs/
+artifacts/llm_cache/
+artifacts/emb/
+artifacts/policy.jsonl
+artifacts/*.log
+submission.json
